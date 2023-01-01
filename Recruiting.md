@@ -15,7 +15,7 @@ XCCVグループの研究メンバーへの応募は以下のGoogle Formへの�
 研究メンバーの応募期間外ではGoogle Formは「回答を受け付けない」ように設定がされているため、「回答を受け付ける」ように設定を更新する必要があります。
 この節ではGoogle Formの設定を更新して、回答を受け付けるようにする手順を説明します。
 
-- [xccv応募フォーム](https://docs.google.com/forms/d/1b3P9gM9Eo012tGuo_7cSLBp51izehj-0iTuPKIR8xq0/edit)
+- [xccv応募フォーム (編集用)](https://docs.google.com/forms/d/1b3P9gM9Eo012tGuo_7cSLBp51izehj-0iTuPKIR8xq0/edit)
 
 > **NOTE**:
 > 応募フォームの編集権限はHQメンバーと一部のXCCVの運営メンバーが持っています。新しく応募フォームの編集権限が必要な場合はHQメンバーに連絡して下さい。
@@ -28,11 +28,12 @@ XCCVグループの研究メンバーへの応募は以下のGoogle Formへの�
 
 <img width="768" alt="Screen Shot 2023-01-01 at 17 19 24" src="https://user-images.githubusercontent.com/21344007/210165031-67fe066a-903d-4744-a7f7-b09792cff86e.png">
 
-<br />
-
-これでGoogle Formの設定が更新された筈です。以下の
+これでGoogle Formの設定が更新された筈です。以下のリンクにアクセスしてフォームへの回答が可能になっていることを確認して下さい。
 
 - [xccv応募フォーム (回答用)](https://docs.google.com/forms/d/e/1FAIpQLSdQTiBHUeJ3mKMgNkpQ2Z1Jdj5iJ7K5_L6dSgBK_MXSDJ5frg/viewform?usp=sf_link)
+
+> **NOTE**:
+> 応募フォームは後の節で説明する自動返信およびSlack通知を行うために[Google Apps Script (GAS)](https://developers.google.com/apps-script)と紐づいています。従って新しいフォームを作成して応募を開始することはしないで下さい。
 
 ## 応募フォームの自動返信およびSlack通知の有効化
 
