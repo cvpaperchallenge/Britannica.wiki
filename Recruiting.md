@@ -13,15 +13,14 @@
 
 XCCVグループの研究メンバーへの応募は以下のGoogle Formへの解答を通じて行います。
 研究メンバーの応募期間外ではGoogle Formは「回答を受け付けない」ように設定がされているため、「回答を受け付ける」ように設定を更新する必要があります。
-ここでは
+この節ではGoogle Formの設定を更新して、回答を受け付けるようにする手順を説明します。
 
 - [xccv応募フォーム](https://docs.google.com/forms/d/1b3P9gM9Eo012tGuo_7cSLBp51izehj-0iTuPKIR8xq0/edit)
 
 > **NOTE**:
 > 応募フォームの編集権限はHQメンバーと一部のXCCVの運営メンバーが持っています。新しく応募フォームの編集権限が必要な場合はHQメンバーに連絡して下さい。
 
-
-研究メンバーの応募期間以外では上記のGoogle Formは「回答を受け付けない」ように設定がされているため、「回答を受け付ける」ように設定を更新します。
+以下の手順に従ってGoogle Formの設定を更新して下さい。
 
 - 上記の「xccv応募フォーム」にアクセスします。
 - 「回答」(英語版では「Responses」) タブをクリックします (画像中の①)。
@@ -29,6 +28,11 @@ XCCVグループの研究メンバーへの応募は以下のGoogle Formへの�
 
 <img width="768" alt="Screen Shot 2023-01-01 at 17 19 24" src="https://user-images.githubusercontent.com/21344007/210165031-67fe066a-903d-4744-a7f7-b09792cff86e.png">
 
+<br />
+
+これでGoogle Formの設定が更新された筈です。以下の
+
+- [xccv応募フォーム (回答用)](https://docs.google.com/forms/d/e/1FAIpQLSdQTiBHUeJ3mKMgNkpQ2Z1Jdj5iJ7K5_L6dSgBK_MXSDJ5frg/viewform?usp=sf_link)
 
 ## 応募フォームの自動返信およびSlack通知の有効化
 
