@@ -9,7 +9,18 @@
 
 # 手順
 
-## 応募フォームの情報更新
+## 応募フォームの有効化
+
+XCCVグループの研究メンバーへの応募は以下のGoogle Formへの解答を通じて行います。
+応募フォームの編集権限はHQメンバーと一部のXCCVの運営メンバーが持っています。
+新しく応募フォームの編集権限が必要な場合はHQメンバーに連絡して下さい。
+
+- [xccv応募フォーム](https://docs.google.com/forms/d/1b3P9gM9Eo012tGuo_7cSLBp51izehj-0iTuPKIR8xq0/edit)
+
+研究メンバーの応募期間以外では上記のGoogle Formは「回答を受け付けない」ように設定がされているため、「回答を受け付ける」ように設定を更新します。
+
+<img width="768" alt="Screen Shot 2023-01-01 at 17 19 24" src="https://user-images.githubusercontent.com/21344007/210165031-67fe066a-903d-4744-a7f7-b09792cff86e.png">
+
 
 ## 応募フォームの自動返信およびSlack通知の有効化
 
