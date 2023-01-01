@@ -1,0 +1,4 @@
+- [Events]()
+  - [Advent Calendar](https://github.com/cvpaperchallenge/Britannica/wiki/cvpaper.challenge-Advent-Calendar)
+- [XCCV](https://github.com/cvpaperchallenge/Britannica/wiki/XCCV)
+  - [Onboarding](https://github.com/cvpaperchallenge/Britannica/wiki/Onboarding)
