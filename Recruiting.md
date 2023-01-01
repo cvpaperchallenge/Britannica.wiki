@@ -19,6 +19,10 @@ XCCVグループの研究メンバーへの応募は以下のGoogle Formへの�
 
 研究メンバーの応募期間以外では上記のGoogle Formは「回答を受け付けない」ように設定がされているため、「回答を受け付ける」ように設定を更新します。
 
+- 上記の「xccv応募フォーム」にアクセスします。
+- 「回答」(英語版では「Responses」) タブをクリックします (画像中の①)。
+- 「回答を受け付けていません」(英語版では「Not accepting responses」) トグルボタンをクリックし、「回答を受付中」(英語版では「Accepting responses」) になったことを確認します。
+
 <img width="768" alt="Screen Shot 2023-01-01 at 17 19 24" src="https://user-images.githubusercontent.com/21344007/210165031-67fe066a-903d-4744-a7f7-b09792cff86e.png">
 
 
