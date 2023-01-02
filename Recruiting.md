@@ -33,9 +33,13 @@ XCCVグループの研究メンバーへの応募は以下のGoogle Formへの�
 - [xccv応募フォーム (回答用)](https://docs.google.com/forms/d/e/1FAIpQLSdQTiBHUeJ3mKMgNkpQ2Z1Jdj5iJ7K5_L6dSgBK_MXSDJ5frg/viewform?usp=sf_link)
 
 > **NOTE**:
-> 応募フォームは後の節で説明する自動返信およびSlack通知を行うために[Google Apps Script (GAS)](https://developers.google.com/apps-script)と紐づいています。従って新しいフォームを作成して応募を開始することはしないで下さい。
+> 応募フォームは次の節で説明するように新規回答があった際にSlack通知を行うための[Google Apps Script (GAS)](https://developers.google.com/apps-script)が紐づいています。従って新しいフォームを作成して応募を開始することはしないで下さい。
 
 ## 応募フォームの自動返信およびSlack通知の有効化
+
+前の節で有効化したGoogle Formには[Google Apps Script (GAS)](https://developers.google.com/apps-script)が紐づいており, 新規回答があった際にSlack通知出来るようになっています。この機能を有効化することによってFormへの新規回答への有無を確認する手間を削減することが出来ます。この節ではGASを用いたSlack通知機能の有効化
+
+
 
 ## HPの情報更新
 
