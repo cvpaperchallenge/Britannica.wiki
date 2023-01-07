@@ -40,7 +40,9 @@ XCCVグループの研究メンバーへの応募は以下のGoogle Formへの�
 > **NOTE**:
 > この節で説明されている内容は既に行われており、何もしなくても大丈夫なはずです。しかし、もしかしたら今後何かの際に動作しなくなる可能性もあるため、どのように設定がされているかをこの節で説明します。次節で説明するフォームのテストの際にSlack通知が動作しなかった場合はこの節の内容を参考に設定を見直して下さい。
 
-前の節で有効化したGoogle Formには[Google Apps Script (GAS)](https://developers.google.com/apps-script)が紐づいており, 新規回答があった際にSlack通知出来るようになっています。この機能を有効化することによってFormへの新規回答への有無を確認する手間を削減することが出来ます。この節ではGASを用いたSlack通知機能の有効化
+前の節で有効化したGoogle Formには[Google Apps Script (GAS)](https://developers.google.com/apps-script)が紐づいており、新規回答があった際にSlack通知出来るようになっています。この機能を有効化することによってFormへの新規回答への有無を確認する手間を削減することが出来ます。この節ではGASを用いたSlack通知機能の有効化の手順を説明します。
+
+(This part is work in progress.)
 
 ## 応募フォームのテスト
 
@@ -54,10 +56,10 @@ XCCVグループの研究メンバーへの応募は以下のGoogle Formへの�
 ## HPの情報更新
 
 XCCVグループの研究メンバーの募集情報をcvpaper.challengeのHPに反映します。
-変更についてはHP担当に依頼をして下さい。
+変更についてはHP担当（2022年12現在は福原）に依頼をして下さい。
 行われる更新内容の例は[こちらのPull Request](https://github.com/gatheluck/cvpaperchallenge-homepage/pull/61)を参考にして下さい。
 
 ## 募集開始の宣伝
 
 最後にXCCVグループの研究メンバーの募集について宣伝を行います。
-cvpaper.challengeのTwitterアカウント管理者（2022年12現在は片岡さん）に連絡をして宣伝を依頼して下さい。
+cvpaper.challengeのTwitterアカウント管理者（2022年12現在は片岡）に連絡をして宣伝を依頼して下さい。
