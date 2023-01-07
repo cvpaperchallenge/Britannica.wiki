@@ -53,13 +53,19 @@ XCCVグループの研究メンバーへの応募は以下のGoogle Formへの�
 
 回答後「応募フォームの有効化」の節に記載されている「xccv応募フォーム (編集用)」のリンクから送信した回答が確認出来れば、Google Formは正常動作しています。また、フォームの回答完了時に、下記の画像のように前節で設定したSlackチャネルに通知がされれば、Slack通知機能も正常動作しています。(2023年1月現在は「XXgrp_xccv_notification」というチャネルを通知用のチャネルとして使用しています。XXには西暦の下2桁の数字が入ります。)
 
-## HPの情報更新
+## HPの情報更新 (募集開始時)
 
-XCCVグループの研究メンバーの募集情報をcvpaper.challengeのHPに反映します。
+XCCVグループの研究メンバーの募集開始の情報をcvpaper.challengeのHPに反映します。
 変更についてはHP担当（2022年12現在は福原）に依頼をして下さい。
 行われる更新内容の例は[こちらのPull Request](https://github.com/gatheluck/cvpaperchallenge-homepage/pull/61)を参考にして下さい。
 
 ## 募集開始の宣伝
 
-最後にXCCVグループの研究メンバーの募集について宣伝を行います。
+XCCVグループの研究メンバーの募集について宣伝を行います。
 cvpaper.challengeのTwitterアカウント管理者（2022年12現在は片岡）に連絡をして宣伝を依頼して下さい。
+
+## HPの情報更新 (募集終了時)
+
+XCCVグループの研究メンバーの募集終了の情報をcvpaper.challengeのHPに反映します。
+変更についてはHP担当（2022年12現在は福原）に依頼をして下さい。
+行われる更新内容の例は[こちらのPull Request](https://github.com/gatheluck/cvpaperchallenge-homepage/pull/67)を参考にして下さい。
